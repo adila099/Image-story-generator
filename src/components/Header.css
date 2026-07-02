@@ -1,0 +1,18 @@
+.header {
+  background: linear-gradient(135deg, #1a2738, #23344d);
+  color: white;
+  padding: 30px 20px;
+  text-align: center;
+}
+
+.header h1 {
+  margin: 0;
+  /* font-size: 28px; */
+  letter-spacing: 1px;
+}
+
+.header p {
+  margin-top: 8px;
+  color: #30c0a2;
+  font-size: 15px;
+}

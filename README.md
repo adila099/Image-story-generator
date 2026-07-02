@@ -1,70 +1,72 @@
-# Getting Started with Create React App
+🤖 AI Image Analyzer
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+AI Image Analyzer is a React-based web application that allows users to upload images and receive intelligent, human-like descriptions using Gemini AI in real time.
 
-## Available Scripts
+✨ Features
 
-In the project directory, you can run:
+🖼️ Upload image with instant preview
 
-### `npm start`
+🤖 AI-powered image analysis using Gemini
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+⚡ Real-time result rendering
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+⏳ Loading state handling for better UX
 
-### `npm test`
+📱 Responsive and clean UI design
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+🛠Tech Stack
 
-### `npm run build`
+React.js
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+JavaScript (ES6)
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+CSS
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+Gemini AI API
 
-### `npm run eject`
+Node.js Backend
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+Fetch API
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+🔄 Application Flow
+User Uploads Image
+        ↓
+Frontend sends image to backend
+        ↓
+Backend processes image using Gemini AI
+        ↓
+AI response returned to frontend
+        ↓
+Result displayed to user
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+📁 Project Structure
+src/
+ ├── components/
+ │    ├── Header.jsx
+ │    ├── ImageUploadCard.jsx
+ │    ├── ResultCard.jsx
+ │    └── Footer.jsx
+ ├── App.jsx
+ └── App.css
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+🌐 API Endpoint
 
-## Learn More
+POST Request
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+http://localhost:3001/gemini
 
-To learn React, check out the [React documentation](https://reactjs.org/).
 
-### Code Splitting
+Response Format
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+{
+  "gemini": "AI generated image description"
+}
 
-### Analyzing the Bundle Size
+▶️ How to Run the Project
+1️⃣ Install dependencies
+npm install
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+2️⃣ Start frontend
+npm start
 
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+3️⃣ Start backend server separately

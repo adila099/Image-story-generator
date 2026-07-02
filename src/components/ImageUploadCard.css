@@ -1,0 +1,83 @@
+.card {
+  background: white;
+  border-radius: 12px;
+  padding: 25px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+  min-height: 420px;
+  display: flex;
+  flex-direction: column;
+}
+
+.card h2 {
+  margin-top: 0;
+  color: #1a2738;
+}
+
+.card p {
+  color: #6e7c89;
+  font-size: 14px;
+}
+
+.file-input {
+  margin-top: 20px;
+  width: 100%;
+}
+
+.preview-box {
+  margin-top: 20px;
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid #ddd;
+  height: 200px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f4f7fb;
+}
+
+.preview-box img {
+  max-height: 100%;
+  max-width: 100%;
+  object-fit: contain;
+}
+
+
+.primary-btn {
+  margin-top: 20px;
+  width: 100%;
+  padding: 12px;
+  background-color: #30c0a2;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: clamp(0.9rem, 2vw, 1rem);
+  cursor: pointer;
+  transition: 0.3s;
+}
+.grey-btn {
+  margin-top: 20px;
+  width: 100%;
+  padding: 12px;
+  background-color: grey;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: clamp(0.9rem, 2vw, 1rem);
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.primary-btn:hover {
+  background-color: #238d7f;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .card {
+    padding: 18px;
+  }
+
+  .preview-box img {
+    max-height: 200px;
+  }
+}
