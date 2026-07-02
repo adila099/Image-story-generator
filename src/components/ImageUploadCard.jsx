@@ -9,8 +9,6 @@ function ImageUploadCard({ handleText }) {
   // Stores actual file object
   const [file, setFile] = useState(null);
 
-  // Stores Base64 version of image (optional usage)
-  const [imageBase64, setImageBase64] = useState(null);
 
   // Loading state for API request
   const [loading, setLoading] = useState(false);
@@ -25,12 +23,7 @@ function ImageUploadCard({ handleText }) {
     // Create preview URL
     setImage(URL.createObjectURL(file));
 
-    // Convert image to Base64 format
-    const reader = new FileReader();
-    reader.onloadend = () => {
-      setImageBase64(reader.result);
-    };
-    reader.readAsDataURL(file);
+    
   };
 
   // Sends image to backend API for AI analysis
